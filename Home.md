@@ -2,16 +2,23 @@ Welcome to the hosted-scripts wiki!
 
 Here you can find the documentation to go with each script.
 
-[Filebrowser](https://github.com/brettpetch/hosted-scripts/wiki/Filebrowser)
+## [Filebrowser](https://github.com/brettpetch/hosted-scripts/wiki/Filebrowser)
+filebrowser provides a file managing interface within a specified directory and it can be used to upload, delete, preview, rename and edit your files. It allows the creation of multiple users and each user can have its own directory. It can be used as a standalone app or as a middleware.
 
-[The Lounge](https://github.com/brettpetch/hosted-scripts/wiki/Lounge)
+## [The Lounge](https://github.com/brettpetch/hosted-scripts/wiki/Lounge)
+The Lounge is a self-hosted web IRC client for the modern world. It has modern features like push notifications, link previews, file uploads, and more to bring IRC into the 21st century. It's always connected to IRC servers while you are offline. Forget about bouncers. Resume where you left off on any device. And it also has a responsive interface, making the client work smoothly on every desktop, smartphone and tablet.
 
-[Overseerr](https://github.com/brettpetch/hosted-scripts/wiki/Overseerr)
+## [Overseerr](https://github.com/brettpetch/hosted-scripts/wiki/Overseerr)
+Overseerr is a free and open source software application for managing requests for your media library. It integrates with your existing services, such as Sonarr, Radarr, and Plex!
 
-[Prowlarr](https://github.com/brettpetch/hosted-scripts/wiki/Prowlarr)
+## [Prowlarr](https://github.com/brettpetch/hosted-scripts/wiki/Prowlarr)
+Prowlarr is an indexer manager/proxy built on the popular arr .net/reactjs base stack to integrate with your various PVR apps. Prowlarr supports management of both Torrent Trackers and Usenet Indexers. It integrates seamlessly with Lidarr, Mylar3, Radarr, Readarr, and Sonarr offering complete management of your indexers with no per app Indexer setup required (we do it all).
 
-[Radarr 4K](https://github.com/brettpetch/hosted-scripts/wiki/Radarr-4K)
+## [Radarr 4K](https://github.com/brettpetch/hosted-scripts/wiki/Radarr-4K)
+Radarr is a movie collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new movies and will interface with clients and indexers to grab, sort, and rename them. It can also be configured to automatically upgrade the quality of existing files in the library when a better quality format becomes available.
 
-[Requestrr](https://github.com/brettpetch/hosted-scripts/wiki/Requestrr)
+## [Requestrr](https://github.com/brettpetch/hosted-scripts/wiki/Requestrr)
+Requestrr is a chatbot used to simplify using services like Sonarr/Radarr/Ombi via the use of chat. Current platform is Discord only, but the bot was built around the ideology of quick adaptation for new features as well as new platforms.
 
-[Sonarr 4K](https://github.com/brettpetch/hosted-scripts/wiki/Sonarr-4K)
+## [Sonarr 4K](https://github.com/brettpetch/hosted-scripts/wiki/Sonarr-4K)
+Sonarr is a PVR for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new episodes of your favorite shows and will grab, sort and rename them. It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.
