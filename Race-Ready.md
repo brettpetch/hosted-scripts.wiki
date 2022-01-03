@@ -15,7 +15,7 @@ brr: Will install node, qbit-race, and nightwalker.
 
 
 ## Troubleshooting
-Logs are stored at `~/.logs/race-ready.log"`. You can view them with the command below.
+Logs are stored at `~/.logs/race-ready.log`. You can view them with the command below.
 
 ```
 less -r +G ~/.logs/race-ready.log
