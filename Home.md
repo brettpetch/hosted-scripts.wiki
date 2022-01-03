@@ -17,6 +17,9 @@ Overseerr is a free and open source software application for managing requests f
 ## [Prowlarr](https://github.com/brettpetch/hosted-scripts/wiki/Prowlarr)
 Prowlarr is an indexer manager/proxy built on the popular arr .net/reactjs base stack to integrate with your various PVR apps. Prowlarr supports management of both Torrent Trackers and Usenet Indexers. It integrates seamlessly with Lidarr, Mylar3, Radarr, Readarr, and Sonarr offering complete management of your indexers with no per app Indexer setup required (we do it all).
 
+## [Race Ready](https://github.com/brettpetch/hosted-scripts/wiki/Race-Ready)
+The Race Ready script is a fast installer to modify the qBittorrent client quickly after getting installed. The script when run with the `brr` option will install node, qbit-race, and nightwalker theme for qBittorrent.
+
 ## [Radarr 4K](https://github.com/brettpetch/hosted-scripts/wiki/Radarr-4K)
 Radarr is a movie collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new movies and will interface with clients and indexers to grab, sort, and rename them. It can also be configured to automatically upgrade the quality of existing files in the library when a better quality format becomes available.
 
