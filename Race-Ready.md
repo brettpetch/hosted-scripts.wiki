@@ -18,7 +18,7 @@ brr: Will install node, qbit-race, and nightwalker.
 Logs are stored at `~/.logs/race-ready.log"`. You can view them with the command below.
 
 ```
-less -r +G ~/.logs/sonarr4k.log
+less -r +G ~/.logs/race-ready.log
 ```
 
 Be sure to read the install nodes during the installer. It will print both your post-script for qbittorrent and your add script for autodl. KEEP THESE HANDY!
