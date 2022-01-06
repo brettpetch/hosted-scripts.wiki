@@ -2,6 +2,9 @@ Welcome to the hosted-scripts wiki!
 
 Here you can find the documentation to go with each script.
 
+## [Autobrr](https://github.com/brettpetch/hosted-scripts/wiki/Autobrr)
+Autobrr monitors IRC announce channels to get releases as soon as they are available with good filtering. Built on Go/React to be resource friendly. A modern single binary replacement for autodl-irssi+rutorrent plugin.
+
 ## [Filebrowser](https://github.com/brettpetch/hosted-scripts/wiki/Filebrowser)
 filebrowser provides a file managing interface within a specified directory and it can be used to upload, delete, preview, rename and edit your files. It allows the creation of multiple users and each user can have its own directory. It can be used as a standalone app or as a middleware.
 
