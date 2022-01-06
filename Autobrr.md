@@ -6,9 +6,9 @@ Due to a vulnerability that has been uncovered, please do not use this script fo
 
 ***
 
+***
 
-
-
+***
 
 
 A frequently asked question we get from customers is if we have support for Autobrr. At the time of writing, we don't officially support it, but it can be installed using a script a community member has written.
