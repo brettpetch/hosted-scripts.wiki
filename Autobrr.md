@@ -1,21 +1,3 @@
-***
-
-***
-
-***
-
-
-# Due to a vulnerability that has been uncovered, please do not use this script for the time being!
-
-
-
-***
-
-***
-
-***
-
-
 A frequently asked question we get from customers is if we have support for Autobrr. At the time of writing, we don't officially support it, but it can be installed using a script a community member has written.
 
 Autobrr monitors IRC announce channels to get releases as soon as they are available with good filtering. Built on Go/React to be resource friendly. A modern single binary replacement for autodl-irssi+rutorrent plugin.
