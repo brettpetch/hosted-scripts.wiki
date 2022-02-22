@@ -26,9 +26,6 @@ The Race Ready script is a fast installer to modify the qBittorrent client quick
 ## [Radarr 4K](https://github.com/brettpetch/hosted-scripts/wiki/Radarr-4K)
 Radarr is a movie collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new movies and will interface with clients and indexers to grab, sort, and rename them. It can also be configured to automatically upgrade the quality of existing files in the library when a better quality format becomes available.
 
-## [Requestrr](https://github.com/brettpetch/hosted-scripts/wiki/Requestrr)
-Requestrr is a chatbot used to simplify using services like Sonarr/Radarr/Ombi via the use of chat. Current platform is Discord only, but the bot was built around the ideology of quick adaptation for new features as well as new platforms.
-
 ## [Sonarr 4K](https://github.com/brettpetch/hosted-scripts/wiki/Sonarr-4K)
 Sonarr is a PVR for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new episodes of your favorite shows and will grab, sort and rename them. It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.
 
