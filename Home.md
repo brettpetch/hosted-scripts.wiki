@@ -26,6 +26,9 @@ The Race Ready script is a fast installer to modify the qBittorrent client quick
 ## [Radarr 4K](https://github.com/brettpetch/hosted-scripts/wiki/Radarr-4K)
 Radarr is a movie collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new movies and will interface with clients and indexers to grab, sort, and rename them. It can also be configured to automatically upgrade the quality of existing files in the library when a better quality format becomes available.
 
+## [Readarr](https://github.com/brettpetch/hosted-scripts/wiki/Readarr)
+Readarr is a ebook collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new books from your favorite authors and will interface with clients and indexers to grab, sort, and rename them.
+
 ## [Sonarr 4K](https://github.com/brettpetch/hosted-scripts/wiki/Sonarr-4K)
 Sonarr is a PVR for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new episodes of your favorite shows and will grab, sort and rename them. It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.
 
