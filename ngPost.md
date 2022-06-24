@@ -22,3 +22,5 @@ These can be helpful in cases where you need to see the output from installation
 ## Troubleshooting
 
 For most troubleshooting, please consider consulting the [ngPost README](https://github.com/mbruel/ngPost/blob/master/README.md).
+
+Note: Due to lack of providing a desktop to the public, SBIO and Swizzin.net customers are not able to use the desktop version of the application. Only CLI will be accessible to the user.
