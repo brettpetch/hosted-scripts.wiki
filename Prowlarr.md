@@ -23,6 +23,18 @@ These can be helpful in cases where you need to see the output from installation
 
 On first run, go to `http://<hostname.io>:<yourportnumber>` to access Prowlarr. This should ask you to setup some credentials. Keep in mind that this application is exposed on the public internet.
 
+### Setting up with other Arrs
+
+#### Sonarr
+
+To setup with Sonarr, you'll first need to get your bind address, which you can do by going to `http://<hostname.io>/sonarr`, logging in, then select "Settings -> General" in your sidebar, then click "Show Advanced" in the top left corner. A bind address field will appear. Copy this number (mine is `10.100.1.254`), then see the screenshot below as to how you should go about getting it running in prowlarr. Note that your ports will be different from those in the screenshot.
+
+![Sonarr](https://i.imgur.com/gAMQAgx.png)
+
+#### Radarr
+
+To setup with Radarr, you'll first need to get your bind address, which you can do by going to `http://<hostname.io>/radarr`, logging in, then select "Settings -> General" in your sidebar, then click "Show Advanced" in the top left corner. A bind address field will appear. Copy this number (mine is `10.100.1.254`), then see the screenshot below as to how you should go about getting it running in prowlarr. Note that your ports will be different from those in the screenshot. Exact same setup as sonarr, I won't be adding an image here.
+
 ## Controlling the Systemd Service
 
 ```bash
