@@ -1,3 +1,9 @@
+While the appslots are quite nice, sometimes you want something pretty to look at when you login. Below, you'll find both the examples and the method you can use to install the motd for your appslot. Note that they are agnostic, meaning that if you like the Swizzin.net or HostingBy one better, go for it, you can use it.
+
+If you are using Swizzin CE or HostingBy Dedicated App, DO NOT USE THESE! It will fail on ssh login, leaving you to fix it yourself.
+
+This is a third party customization. The author, Swizzin.net, and/or HostingBy.Design is not responsible for any abnormal or hanging processes due to using this addition.
+
 ## HostingBy.Design MOTD Addition
 
 ### Example
@@ -67,3 +73,13 @@ EOF
 touch $HOME/.hushlogin
 ```
 
+## Special Thanks
+
+Thanks to community member Alex for the HostingBy ASCII logo. 
+
+
+### You can support Alex with the following links:
+
+> Ko-fi (PayPal): https://ko-fi.com/U7U46LR9L
+> By renting a server with Alex's affiliate link: https://clients.walkerservers.com/aff.php?aff=249
+> Alex's Monero: `44ow4aVdjJK7opDHpRsTiXV6hh5y1T7W81phsasJPBcARox7shnWCemDts6rC3icMA6AuBTV4cWR56dFujcLK7P2TYwBQZv`
