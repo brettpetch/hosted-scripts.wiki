@@ -13,6 +13,10 @@ qbitrace: Will install and configure qbit-race.
 brr: Will install node, qbit-race, and nightwalker.
 ```
 
+#### Update:
+
+qBit-Race is now depreciated. What does this mean? I won't provide support on it if you experience issues. Try Autobrr instead.
+
 
 ## Troubleshooting
 Logs are stored at `~/.logs/race-ready.log`. You can view them with the command below.
