@@ -14,6 +14,9 @@ We have build together a script that will allow you to easily setup FTP Access f
 ## [The Lounge](https://github.com/brettpetch/hosted-scripts/wiki/Lounge)
 The Lounge is a self-hosted web IRC client for the modern world. It has modern features like push notifications, link previews, file uploads, and more to bring IRC into the 21st century. It's always connected to IRC servers while you are offline. Forget about bouncers. Resume where you left off on any device. And it also has a responsive interface, making the client work smoothly on every desktop, smartphone and tablet.
 
+## [MOTD](https://github.com/brettpetch/hosted-scripts/wiki/MOTD)
+A message of the day that shows you vitals of the server.
+
 ## [ngPost](https://github.com/brettpetch/hosted-scripts/wiki/ngPost)
 ngPost is a Command Line (or minimalist GUI) usenet poster for binaries developed in C++/QT designed to be as fast as possible and offer all the main features to post data easily and safely. Releases for Linux, Windows and MacOS are available.
 
