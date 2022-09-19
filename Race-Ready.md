@@ -15,7 +15,7 @@ brr: Will install node, qbit-race, and nightwalker.
 
 #### Update:
 
-qBit-Race is now depreciated. What does this mean? I won't provide support on it if you experience issues. Try Autobrr instead.
+qBit-Race is now depreciated. What does this mean? I won't provide support on it if you experience issues. Try [Autobrr](https://github.com/brettpetch/hosted-scripts/wiki/Autobrr) instead.
 
 
 ## Troubleshooting
