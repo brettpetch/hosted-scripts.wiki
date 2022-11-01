@@ -1,5 +1,7 @@
 A frequently asked question we get from customers is if we have support for filebrowser. At the time of writing, we don't officially support it, but it can be installed using a script a community member has written.
 
+Filebrowser provides a file managing interface within a specified directory and it can be used to upload, delete, preview, rename and edit your files. It allows the creation of multiple users and each user can have its own directory. It can be used as a standalone app or as a middleware.
+
 ## Installation
 
 This installer will use your existing username and a randomly generated password (or one of your choice) to secure filebrowser. Please consider reading the script on [GitHub](https://github.com/brettpetch/hosted-scripts/blob/master/filebrowser.sh) before running it. The installer will output a port number with how to access the filebrowser install on completion. Please remember this number.
