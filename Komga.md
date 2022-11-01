@@ -2,7 +2,7 @@ A frequently asked question we get from customers is if we have support for Komg
 
 ## Installation
 
-This installer will not be secured by default. Please change this password and be sure to disable uPNP and other discovery ports after setup. Please consider reading the script on [GitHub](https://github.com/brettpetch/hosted-scripts/blob/master/komga.sh) before running it. The installer will output a port number with how to access the Subsonic install on completion. Please remember this number.
+This installer will not be secured by default. Please change this password and be sure to disable uPNP and other discovery ports after setup. Please consider reading the script on [GitHub](https://github.com/brettpetch/hosted-scripts/blob/master/komga.sh) before running it. The installer will output a port number with how to access the Komga install on completion. Please remember this number.
 
 ```bash
 bash <(curl -sL "https://github.com/brettpetch/hosted-scripts/raw/master/komga.sh")
@@ -17,7 +17,7 @@ less -r +G ~/.logs/komga.log
 
 These can be helpful in cases where you need to see the output from installation.
 :::
-On first run, go to `https://<hostname.io>:<yourportnumber>/komga` to access Subsonic. This should ask you for a login. You will also receive a warning about SSL, which can be ignored safely.
+On first run, go to `https://<hostname.io>:<yourportnumber>/komga` to access Komga. This should ask you for a login. You will also receive a warning about SSL, which can be ignored safely.
 
 The default login to the program is admin/admin.
 
