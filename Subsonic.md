@@ -1,5 +1,7 @@
 A frequently asked question we get from customers is if we have support for Subsonic. At the time of writing, we don't officially support it, but it can be installed using a script a community member has written.
 
+Subsonic is a web-based media server written in the Java programming language, so it can run on any Java-supported operating system. It is with an easy to use web interface and allows us to share music and videos with multiple users. You can stream your music from home and listen to your music from anywhere.
+
 ## Installation
 
 This installer will use admin/admin to secure the application by default. Please change this password and be sure to disable uPNP and other discovery ports after setup. Please consider reading the script on [GitHub](https://github.com/brettpetch/hosted-scripts/blob/master/subsonic.sh) before running it. The installer will output a port number with how to access the Subsonic install on completion. Please remember this number.
