@@ -1,3 +1,5 @@
+Kavita is a full-fledged, fast, cross-platform, & open-source manga, comic, and book server. Built from the ground up with a focus on manga and a goal of being a full solution to your reading needs. Set up your own server and share your manga, comics, and e-book collection with your friends and family.
+
 A frequently asked question we get from customers is if we have support for Kavita. At the time of writing, we don't officially support it, but it can be installed using a script a community member has written.
 
 ## Installation
