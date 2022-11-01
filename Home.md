@@ -14,7 +14,12 @@ Filebrowser provides a file managing interface within a specified directory and 
 
 We have build together a script that will allow you to easily setup FTP Access for your guest users. Bandwidth to this FTP client will be counted against your bandwidth quota.
 
+## [Kavita](https://github.com/brettpetch/hosted-scripts/wiki/Kavita)
+
+Kavita is a full-fledged, fast, cross-platform, & open-source manga, comic, and book server. Built from the ground up with a focus on manga and a goal of being a full solution to your reading needs. Set up your own server and share your manga, comics, and e-book collection with your friends and family.
+
 ## [Komga](https://github.com/brettpetch/hosted-scripts/wiki/Komga)
+
 Komga is a free and open source comics/mangas server.
 
 ## [The Lounge](https://github.com/brettpetch/hosted-scripts/wiki/Lounge)
