@@ -8,11 +8,14 @@ Autobrr monitors IRC announce channels to get releases as soon as they are avail
 
 ## [Filebrowser](https://github.com/brettpetch/hosted-scripts/wiki/Filebrowser)
 
-filebrowser provides a file managing interface within a specified directory and it can be used to upload, delete, preview, rename and edit your files. It allows the creation of multiple users and each user can have its own directory. It can be used as a standalone app or as a middleware.
+Filebrowser provides a file managing interface within a specified directory and it can be used to upload, delete, preview, rename and edit your files. It allows the creation of multiple users and each user can have its own directory. It can be used as a standalone app or as a middleware.
 
 ## [Guest FTP](https://github.com/brettpetch/hosted-scripts/wiki/Guest-FTP)
 
 We have build together a script that will allow you to easily setup FTP Access for your guest users. Bandwidth to this FTP client will be counted against your bandwidth quota.
+
+## [Komga](https://github.com/brettpetch/hosted-scripts/wiki/Komga)
+Komga is a free and open source comics/mangas server.
 
 ## [The Lounge](https://github.com/brettpetch/hosted-scripts/wiki/Lounge)
 
