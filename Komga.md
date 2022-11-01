@@ -1,5 +1,7 @@
 A frequently asked question we get from customers is if we have support for Komga. At the time of writing, we don't officially support it, but it can be installed using a script a community member has written.
 
+Komga is a free and open source comics/mangas server.
+
 ## Installation
 
 This installer will not be secured by default. Please change this password and be sure to disable uPNP and other discovery ports after setup. Please consider reading the script on [GitHub](https://github.com/brettpetch/hosted-scripts/blob/master/komga.sh) before running it. The installer will output a port number with how to access the Komga install on completion. Please remember this number.
