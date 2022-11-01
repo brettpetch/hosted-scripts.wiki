@@ -1,4 +1,4 @@
-A frequently asked question we get from customers is if we have support for Subsonic. At the time of writing, we don't officially support it, but it can be installed using a script a community member has written.
+A frequently asked question we get from customers is if we have support for Komga. At the time of writing, we don't officially support it, but it can be installed using a script a community member has written.
 
 ## Installation
 
