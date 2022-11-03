@@ -14,7 +14,7 @@ bash <(curl -sL "https://github.com/brettpetch/hosted-scripts/raw/master/autobrr
 If something goes wrong during your install, please consider checking the logs and the output in your console. You may find them by running the following:
 
 ```bash
-less -r +G ~/.logs/autobrr.log
+less -r +G "$HOME/.logs/autobrr.log"
 ```
 
 These can be helpful in cases where you need to see the output from installation.
@@ -37,7 +37,7 @@ For most troubleshooting, please consider consulting the [Autobrr Docs](https://
 Run the following via SSH.
 
 ```bash
-grep "port" /home/$(whoami)/.config/autobrr/config.toml
+grep "port" "$HOME/.config/autobrr/config.toml"
 ```
 
 #### Viewing logs
