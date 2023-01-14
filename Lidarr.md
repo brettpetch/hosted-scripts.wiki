@@ -1,3 +1,5 @@
+## Note: This is ONLY an upgrade script! It requires that you install Lidarr via `box`
+
 A frequently asked question we get from customers is if we have support for Lidarr .NET Core. At the time of writing, we don't officially support it, but it can be upgraded using a script a community member has written.
 
 Lidarr is a music collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new tracks from your favorite artists and will grab, sort and rename them. It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.
