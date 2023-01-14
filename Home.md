@@ -77,3 +77,7 @@ Subsonic is a web-based media server written in the Java programming language, s
 ## [Unpackerr](https://github.com/brettpetch/hosted-scripts/wiki/Unpackerr)
 
 This application runs as a daemon on your download host. It checks for completed downloads and extracts them so Lidarr, Radarr, Readarr, Sonarr may import them. There are a handful of options out there for extracting and deleting files after your client downloads them. I just didn't care for any of them, so I wrote my own. I wanted a small single-binary with reasonable logging that can extract downloaded archives and clean up the mess after they've been imported.
+
+## [Whisparr](https://github.com/brettpetch/hosted-scripts/wiki/Whisparr)
+
+Whisparr is an adult movie collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new movies and will interface with clients and indexers to grab, sort, and rename them. It can also be configured to automatically upgrade the quality of existing files in the library when a better quality format becomes available. Note that only one type of a given movie is supported. If you want both an 4k version and 1080p version of a given movie you will need multiple instances.
