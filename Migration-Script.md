@@ -1,6 +1,6 @@
 A frequently asked question we get from customers is if we are able to move their data for them. At the time of writing, we don't officially support it, but it can be achieved using a script a community member has written.
 
-https://github.com/brettpetch/hosted-scripts/blob/migrations/migration.sh
+https://github.com/brettpetch/hosted-scripts/raw/master/migration.sh
 
 When you run the script, you'll be presented a dialogue that looks like this. On the old machine, run `move`, it will create a file that details what was installed on the old slot, and move all files into the '$HOME/old' directory on the new slot. Using a `screen` window is highly recommended. This would look like `screen -S migration` then running the migration script from inside that window. After you think that the move is happening, use `ctl-a`, then `ctl-d` to disconnect from the screen session. You can check back in on it by doing `screen -r migration` and disconnect the same was as necessary.
 
