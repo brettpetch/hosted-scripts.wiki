@@ -18,3 +18,5 @@ exit = Exits Installer
 On the new slot, after your migration has completed, run `migrate` -- this will move the app configurations around and put things back the way they were. If anything goes wrong, there should be a backup of the original config, or you can restore any file from inside the `old` directory as it is a 1:1 copy of your old slot.
 
 Do reach out in the appropriate Discord should you have issues. The script is considered to be in an `open beta` state.
+
+You will need to move the actual data back into the home directory (IE your torrents and media directories) from the migration BEFORE running the `migrate` hook. 
