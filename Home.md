@@ -34,7 +34,7 @@ Lidarr is a music collection manager for Usenet and BitTorrent users. It can mon
 
 The Lounge is a self-hosted web IRC client for the modern world. It has modern features like push notifications, link previews, file uploads, and more to bring IRC into the 21st century. It's always connected to IRC servers while you are offline. Forget about bouncers. Resume where you left off on any device. And it also has a responsive interface, making the client work smoothly on every desktop, smartphone and tablet.
 
-## [Migration Script]()
+## [Migration Script](https://github.com/brettpetch/hosted-scripts/wiki/Migration-Script)
 
 A Script that allows HostingBy and Swizzin.net customers swap servers / usernames.
 
