@@ -29,6 +29,12 @@ On first run, go to `http://<hostname.io>:<yourportnumber>` to access Readarr. T
 systemctl (start|stop|restart|reload|enable|disable) --user readarr
 ```
 
+## Securing Unofficial Arrs
+
+**Securing unofficial arrs**
+
+After install, on sidebar, click Settings icon (the three gears at the top) and then click the General tab. Under Security, click the dropdown menu next to Authentication and select Forms (Login page). Two fields will appear and you can set a username and password for the web UI.
+
 ## Troubleshooting
 
 For most troubleshooting, please consider consulting the [Readarr Docs](https://wiki.servarr.com/readarr).
