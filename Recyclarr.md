@@ -1,4 +1,4 @@
-Recyclarr is a command-line application that will automatically synchronize recommended settings from the [TRaSH guides](https://trash-guides.info/) to your Sonarr/Radarr instances.
+[Recyclarr](https://recyclarr.dev/wiki/) is a command-line application that will automatically synchronize recommended settings from the [TRaSH guides](https://trash-guides.info/) to your Sonarr/Radarr instances.
 
 ## Installation
 ```bash
@@ -13,16 +13,11 @@ uninstall: Will remove recyclarr with any config.
 
 ```
 
-#### Update:
-
-qBit-Race is now depreciated. What does this mean? I won't provide support on it if you experience issues. Try [Autobrr](https://github.com/brettpetch/hosted-scripts/wiki/Autobrr) instead.
-
-
 ## Troubleshooting
-Logs are stored at `~/.logs/race-ready.log`. You can view them with the command below.
+Logs are stored at `~/.logs/recyclarr.log`. You can view them with the command below.
 
 ```
-less -r +G ~/.logs/race-ready.log
+less -r +G ~/.logs/recyclarr.log
 ```
 
-Be sure to read the install nodes during the installer. It will print both your post-script for qbittorrent and your add script for autodl. KEEP THESE HANDY!
+Main support articles can be found on the [Recylarr wiki](https://recyclarr.dev/wiki/)
