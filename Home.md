@@ -70,6 +70,10 @@ Radarr is a movie collection manager for Usenet and BitTorrent users. It can mon
 
 Readarr is a ebook collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new books from your favorite authors and will interface with clients and indexers to grab, sort, and rename them.
 
+## [Recyclarr](https://github.com/brettpetch/hosted-scripts/wiki/Recyclarr)
+
+Recyclarr is a command-line application that will automatically synchronize recommended settings from the [TRaSH guides](https://trash-guides.info/) to your Sonarr/Radarr instances.
+
 ## [Sonarr 4K](https://github.com/brettpetch/hosted-scripts/wiki/Sonarr-4K)
 
 Sonarr is a PVR for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new episodes of your favorite shows and will grab, sort and rename them. It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.
