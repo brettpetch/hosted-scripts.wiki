@@ -22,11 +22,15 @@ Before installation, please consider reading the installer script. You can read 
 
 You can run the script by using the following command:
 
+```bash
 bash <(curl -sL "https://github.com/brettpetch/hosted-scripts/raw/master/cloudflared.sh")
+```
 
 :::tip If something goes wrong during your install, please consider checking the logs and the output in your console. You may find them by running the following:
 
+```bash
 less -r +G "$HOME/.logs/cloudflared.log"
+```
 
 These can be helpful in cases where you need to see the output from installation. :::
 
