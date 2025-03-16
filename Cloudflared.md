@@ -43,7 +43,7 @@ Note: THERE WILL BE NO SUPPORT FOR ANY ASPECT OF THIS APP FROM EITHER MYSELF OR 
 ## Notes:
 
 ### Jellyseerr
-You can expose the overseerr or jellyseerr application by using its bind address and port.
+You can expose the overseerr or jellyseerr application by using its bind address and port. Your Jellyseerr port can be pulled from `$HOME/jellyseerr/env.conf`
 
 ![Jellyseerr Configuration in Tunnel](https://github.com/brettpetch/hosted-scripts/blob/master/.github/jellyseerr.png?raw=true)
 
