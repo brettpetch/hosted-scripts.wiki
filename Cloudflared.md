@@ -39,7 +39,7 @@ Note: THERE WILL BE NO SUPPORT FOR ANY ASPECT OF THIS APP FROM EITHER MYSELF OR 
 ## Notes:
 
 ### Jellyseerr
-You can expose the overseerr or jellyseerr application by 
+You can expose the overseerr or jellyseerr application by using its bind address and port.
 
 ### Exposing Other Services
 You can expose other services via cloudflared (like the unofficial filebrowser). 
