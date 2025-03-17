@@ -2,10 +2,6 @@ Welcome to the hosted-scripts wiki!
 
 Here you can find the documentation to go with each script.
 
-## [Autobrr](https://github.com/brettpetch/hosted-scripts/wiki/Autobrr)
-
-Autobrr monitors IRC announce channels to get releases as soon as they are available with good filtering. Built on Go/React to be resource friendly. A modern single binary replacement for autodl-irssi+rutorrent plugin.
-
 ## [Filebrowser](https://github.com/brettpetch/hosted-scripts/wiki/Filebrowser)
 
 Filebrowser provides a file managing interface within a specified directory and it can be used to upload, delete, preview, rename and edit your files. It allows the creation of multiple users and each user can have its own directory. It can be used as a standalone app or as a middleware.
@@ -30,10 +26,6 @@ Komga is a free and open source comics/mangas server.
 
 Lidarr is a music collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new tracks from your favorite artists and will grab, sort and rename them. It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.
 
-## [The Lounge](https://github.com/brettpetch/hosted-scripts/wiki/Lounge)
-
-The Lounge is a self-hosted web IRC client for the modern world. It has modern features like push notifications, link previews, file uploads, and more to bring IRC into the 21st century. It's always connected to IRC servers while you are offline. Forget about bouncers. Resume where you left off on any device. And it also has a responsive interface, making the client work smoothly on every desktop, smartphone and tablet.
-
 ## [Migration Script](https://github.com/brettpetch/hosted-scripts/wiki/Migration-Script)
 
 A Script that allows HostingBy and Swizzin.net customers swap servers / usernames.
@@ -53,10 +45,6 @@ ngPost is a Command Line (or minimalist GUI) usenet poster for binaries develope
 ## [Overseerr](https://github.com/brettpetch/hosted-scripts/wiki/Overseerr)
 
 Overseerr is a free and open source software application for managing requests for your media library. It integrates with your existing services, such as Sonarr, Radarr, and Plex!
-
-## [Prowlarr](https://github.com/brettpetch/hosted-scripts/wiki/Prowlarr)
-
-Prowlarr is an indexer manager/proxy built on the popular arr .net/reactjs base stack to integrate with your various PVR apps. Prowlarr supports management of both Torrent Trackers and Usenet Indexers. It integrates seamlessly with Lidarr, Mylar3, Radarr, Readarr, and Sonarr offering complete management of your indexers with no per app Indexer setup required (we do it all).
 
 ## [Race Ready](https://github.com/brettpetch/hosted-scripts/wiki/Race-Ready)
 
