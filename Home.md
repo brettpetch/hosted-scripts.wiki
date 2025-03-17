@@ -2,6 +2,10 @@ Welcome to the hosted-scripts wiki!
 
 Here you can find the documentation to go with each script.
 
+## [Cloudflared](https://github.com/brettpetch/hosted-scripts/wiki/Cloudflared)
+
+Cloudflared an easy way to host a cloudflare proxied webserver on shared infrastructure.
+
 ## [Filebrowser](https://github.com/brettpetch/hosted-scripts/wiki/Filebrowser)
 
 Filebrowser provides a file managing interface within a specified directory and it can be used to upload, delete, preview, rename and edit your files. It allows the creation of multiple users and each user can have its own directory. It can be used as a standalone app or as a middleware.
