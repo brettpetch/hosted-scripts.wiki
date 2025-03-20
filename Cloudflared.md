@@ -47,6 +47,13 @@ You can expose the overseerr or jellyseerr application by using its bind address
 
 ![Jellyseerr Configuration in Tunnel](https://github.com/brettpetch/hosted-scripts/blob/master/.github/jellyseerr.png?raw=true)
 
+### Filebrowser
+You can expose the Filebrowser application by using its bind address and port. Note that the URL input MUST be HTTPS and No TLS Verify must be enabled.
+
+If you are using the `box install` script, you will need to use an alternative configuration. For the official `box` install on hosted, you will need to set to HTTP.
+
+![Filebrowser Configuration in Tunnel](https://github.com/brettpetch/hosted-scripts/blob/master/.github/filebrowser-cloudflared.png?raw=true)
+
 ### Exposing Other Services
 You can expose other services via cloudflared (like the unofficial filebrowser). 
 
