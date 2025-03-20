@@ -48,19 +48,19 @@ You can expose the overseerr or jellyseerr application by using its bind address
 ![Jellyseerr Configuration in Tunnel](https://github.com/brettpetch/hosted-scripts/blob/master/.github/jellyseerr.png?raw=true)
 
 ### Filebrowser
-You can expose the Filebrowser application by using its bind address and port. Note that the URL input MUST be HTTPS and No TLS Verify must be enabled.
 
-If you are using the `box install` script, you will need to use an alternative configuration. For the official `box` install on hosted, you will need to set to HTTP.
+#### Hosted-Scripts Filebrowser Install
+You can expose the Filebrowser application by using its bind address and port. Note that the URL input MUST be HTTPS and No TLS Verify must be enabled. To prevent access outside of the proxied domain, you will need to bind to your subnet. To do this, you can configure filebrowser in hosted-scripts using the script below.
 
-To prevent access outside of the proxied domain, you will need to bind to your subnet. To do this, you can configure filebrowser in hosted-scripts as follows. If you installed via `box`, you can skip this step.
-
-```
+```bash
 systemctl --user stop filebrowser
 filebrowser config set -a $(cat "$HOME/.install/subnet.lock") -l "$HOME/.config/Filebrowser/filebrowser.log" -d "$HOME/.config/Filebrowser/filebrowser.db"
 systemctl --user start filebrowser
 ```
-
 ![Filebrowser Configuration in Tunnel](https://github.com/brettpetch/hosted-scripts/blob/master/.github/filebrowser-cloudflared.png?raw=true)
+
+#### Box Filebrowser Install
+If you installed via `box`, ignore the above and use the same instructions that were used for jellyseerr. You will need to set to HTTP, and the subpath will be /filebrowser. Note that in an upcoming version of the script this may be unneeded and will be on /username/filebrowser without basic auth (instead relying on application auth as this config offers). 
 
 ### Exposing Other Services
 You can expose other services via cloudflared (like the unofficial filebrowser). 
