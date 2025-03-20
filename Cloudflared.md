@@ -52,6 +52,14 @@ You can expose the Filebrowser application by using its bind address and port. N
 
 If you are using the `box install` script, you will need to use an alternative configuration. For the official `box` install on hosted, you will need to set to HTTP.
 
+To prevent access outside of the proxied domain, you will need to bind to your subnet. To do this, you can configure filebrowser in hosted-scripts as follows. If you installed via `box`, you can skip this step.
+
+```
+systemctl --user stop filebrowser
+filebrowser config set -a $(cat "$HOME/.install/subnet.lock") -l "$HOME/.config/Filebrowser/filebrowser.log" -d "$HOME/.config/Filebrowser/filebrowser.db"
+systemctl --user start filebrowser
+```
+
 ![Filebrowser Configuration in Tunnel](https://github.com/brettpetch/hosted-scripts/blob/master/.github/filebrowser-cloudflared.png?raw=true)
 
 ### Exposing Other Services
