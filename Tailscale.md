@@ -47,4 +47,12 @@ You can expose other services via Tailscale (like the unofficial filebrowser).
 
 To do this, you will need to know the ip of your subnet. You can find this by connecting to your slot via SSH, then running `cat $HOME/.install/subnet.lock`. You can then get the port for the application either from its interface or from the command line in `$HOME/.config/` - the port will be located in the configuration files for the application and may be referenced as the HTTP or HTTPS port. 
 
+## Accessing Tailnet Devices
+
+You need to consult this page: https://tailscale.com/kb/1112/userspace-networking#configure-your-application-to-use-socks5-or-http
+
+Your proxy info is located in the `ExecStart` line of `$HOME/.config/systemd/user/tailscale.servcie`
+
+Your proxy info can be found 
+
 Additional Note: For these services, you may need to configure baseurl support. Note that you are responsible for any applications that you expose to the internet without authentication.
