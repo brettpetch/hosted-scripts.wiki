@@ -51,7 +51,7 @@ To do this, you will need to know the ip of your subnet. You can find this by co
 
 You need to consult this page: https://tailscale.com/kb/1112/userspace-networking#configure-your-application-to-use-socks5-or-http
 
-Your proxy info is located in the `ExecStart` line of `$HOME/.config/systemd/user/tailscale.servcie`
+Your proxy info is located in the `ExecStart` line of `$HOME/.config/systemd/user/tailscaled.servcie`
 
 Your proxy info can be found 
 
