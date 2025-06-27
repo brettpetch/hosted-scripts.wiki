@@ -2,7 +2,7 @@
 
 ## Installation
 ```bash
-bash <(curl -sL "https://github.com/brettpetch/hosted-scripts/blob/master/recyclarr.sh")
+bash <(curl -sL "https://raw.githubusercontent.com/brettpetch/hosted-scripts/refs/heads/master/recyclarr.sh")
 ```
 
 #### Options: 
