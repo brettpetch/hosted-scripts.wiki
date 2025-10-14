@@ -46,7 +46,7 @@ Mylar allows you to create a watchlist of series that it monitors for various th
 
 ngPost is a Command Line (or minimalist GUI) usenet poster for binaries developed in C++/QT designed to be as fast as possible and offer all the main features to post data easily and safely. Releases for Linux, Windows and MacOS are available.
 
-## [Overseerr](https://github.com/brettpetch/hosted-scripts/wiki/Overseerr)
+## [Seerr](https://github.com/brettpetch/hosted-scripts/wiki/Seerr)
 
 Overseerr is a free and open source software application for managing requests for your media library. It integrates with your existing services, such as Sonarr, Radarr, and Plex!
 
