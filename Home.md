@@ -46,10 +46,6 @@ Mylar allows you to create a watchlist of series that it monitors for various th
 
 ngPost is a Command Line (or minimalist GUI) usenet poster for binaries developed in C++/QT designed to be as fast as possible and offer all the main features to post data easily and safely. Releases for Linux, Windows and MacOS are available.
 
-## [Seerr](https://github.com/brettpetch/hosted-scripts/wiki/Seerr)
-
-Overseerr is a free and open source software application for managing requests for your media library. It integrates with your existing services, such as Sonarr, Radarr, and Plex!
-
 ## [Race Ready](https://github.com/brettpetch/hosted-scripts/wiki/Race-Ready)
 
 The Race Ready script is a fast installer to modify the qBittorrent client quickly after getting installed. The script when run with the `brr` option will install node, qbit-race, and nightwalker theme for qBittorrent.
@@ -69,6 +65,10 @@ Recyclarr is a command-line application that will automatically synchronize reco
 ## [Sonarr 4K](https://github.com/brettpetch/hosted-scripts/wiki/Sonarr-4K)
 
 Sonarr is a PVR for Usenet and BitTorrent users. It can monitor multiple RSS feeds for new episodes of your favorite shows and will grab, sort and rename them. It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.
+
+## [Seerr](https://github.com/brettpetch/hosted-scripts/wiki/Seerr)
+
+Seerr is a free and open source software application for managing requests for your media library. It integrates with the media server of your choice: [Jellyfin](https://jellyfin.org/), [Plex](https://plex.tv/), and [Emby](https://emby.media/). In addition, it integrates with your existing services, such as [Sonarr](https://sonarr.tv/), [Radarr](https://radarr.video/).
 
 ## [Subsonic](https://github.com/brettpetch/hosted-scripts/wiki/Subsonic)
 
