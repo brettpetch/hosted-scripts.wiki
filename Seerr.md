@@ -1,6 +1,6 @@
 A frequently asked question we get from customers is if we have support for Seerr. At the time of writing, we don't officially support it, but it can be installed using a script a community member has written.
 
-Seerr is a free and open source software application for managing requests for your media library. It integrates with your existing services, such as Sonarr, Radarr, and Plex!
+Seerr is a free and open source software application for managing requests for your media library. It is now the successor to Jellyseerr and Overseerr. It integrates with the media server of your choice: [Jellyfin](https://jellyfin.org/), [Plex](https://plex.tv/), and [Emby](https://emby.media/). In addition, it integrates with your existing services, such as [Sonarr](https://sonarr.tv/), [Radarr](https://radarr.video/).
 
 ## Installation
 
